@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: telegram-subscription-gate-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
